@@ -498,7 +498,15 @@
 </div>
 
 <script>
-  // Mode 1: PIPL applies (mainland China) - toggle between the Chinese and English PIPL text.
+  // Always PIPL mode - toggle between the Chinese and English translation of the SAME document.
+  // No IP-based geo-detection any more (removed 2026-11-09): a Huawei AppGallery reviewer's own
+  // test device/network apparently resolved to a non-China country via the ipapi.co lookup this
+  // used to make, which silently switched them to the general-English block below and caused a
+  // real review rejection for "no Chinese version available" / missing developer name (that block
+  // never had the full developer name). This URL was submitted specifically to Huawei as the
+  // China-compliance privacy policy URL, so it now always shows the Chinese PIPL text by default,
+  // with a manual toggle for anyone who needs the English translation instead - matching the same
+  // fix applied in-app (see the WonderAlarm Android app's PrivacyGateActivity/PrivacyPolicyActivity).
   function setPiplLang(lang) {
     document.getElementById('content-zh').style.display = (lang === 'zh') ? 'block' : 'none';
     document.getElementById('content-en-pipl').style.display = (lang === 'en') ? 'block' : 'none';
@@ -509,43 +517,9 @@
     document.documentElement.lang = lang;
   }
 
-  // Mode 2: PIPL does not apply (outside mainland China) - general English policy, no toggle.
-  function setGeneralMode() {
-    document.getElementById('content-zh').style.display = 'none';
-    document.getElementById('content-en-pipl').style.display = 'none';
-    document.getElementById('content-en-general').style.display = 'block';
-    document.querySelector('.lang-switch').style.display = 'none';
-    document.documentElement.lang = 'en';
-  }
-
-  (function () {
-    // Safe default while location is being determined (and if detection fails): the Chinese
-    // PIPL text, since that is the content Huawei has already reviewed and approved for this URL.
-    setPiplLang('zh');
-
-    var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
-    var timeoutId = setTimeout(function () { if (controller) controller.abort(); }, 4000);
-
-    fetch('https://ipapi.co/json/', controller ? { signal: controller.signal } : {})
-      .then(function (res) { return res.json(); })
-      .then(function (data) {
-        clearTimeout(timeoutId);
-        var country = (data && data.country_code) ? String(data.country_code).toUpperCase() : null;
-        if (country && country !== 'CN') {
-          setGeneralMode();
-        } else {
-          // Mainland China, or country could not be determined from a successful response:
-          // keep PIPL mode, just pick the sub-language from the browser's own setting.
-          var navLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-          setPiplLang(navLang.indexOf('zh') === 0 ? 'zh' : 'en');
-        }
-      })
-      .catch(function () {
-        clearTimeout(timeoutId);
-        // Geo-IP lookup failed or timed out - keep the safe default (Chinese PIPL text) already set above.
-      });
-  })();
+  setPiplLang('zh');
 </script>
 
 </body>
 </html>
+
