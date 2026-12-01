@@ -50,7 +50,7 @@
     color: #fff;
     border-color: #3a6ea5;
   }
-  #content-en-pipl, #content-en-general { display: none; }
+  #content-en-pipl { display: none; }
   a { color: #1a5fb4; }
 </style>
 </head>
@@ -133,6 +133,7 @@
 <ul>
   <li><strong>华为 AGConnect Core / HiAnalytics（华为分析服务）</strong> — 运营方：华为软件技术有限公司；收集数据：设备标识符、应用使用统计、应用事件；目的：使用情况分析、服务运行；隐私政策：<a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
   <li><strong>华为广告服务（HUAWEI Ads Kit）</strong> — 运营方：华为软件技术有限公司及合作广告主；收集数据：设备标识符（如 OAID，以及在适用设备和服务中使用的其他标识符）、广告互动数据；目的：广告投放；隐私政策：<a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
+  <li><strong>华为应用市场应用更新服务（HUAWEI AppGallery）</strong> — 运营方：华为软件技术有限公司；收集数据：应用包名及版本号、设备信息（如设备型号、系统版本）；目的：检查华为应用市场中是否有本应用的新版本；隐私政策：<a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
   <li><strong>Google Cloud Platform（我们自己的后端基础设施，包括 Firestore 和 Cloud Functions）</strong> — 运营方：Google LLC；收集数据：请求所需的城市名称、货币代码、语言选择，以及经哈希处理的 IP 地址；目的：提供天气、空气质量、汇率、新闻简报功能；隐私政策：<a href="https://cloud.google.com/terms/cloud-privacy-notice">https://cloud.google.com/terms/cloud-privacy-notice</a></li>
   <li><strong>OpenWeatherMap</strong> — 运营方：OpenWeather Ltd；收集数据：经由我们后端转发的城市名称（用于定位）及经纬度坐标；目的：提供天气与空气质量数据；隐私政策：<a href="https://openweathermap.org/privacy-policy">https://openweathermap.org/privacy-policy</a></li>
   <li><strong>WeatherAPI.com</strong> — 运营方：WeatherAPI.com；收集数据：经由我们后端转发的城市名称；目的：当 OpenWeatherMap 暂时不可用时，作为天气数据的备用来源；隐私政策：<a href="https://www.weatherapi.com/privacy.aspx">https://www.weatherapi.com/privacy.aspx</a></li>
@@ -141,7 +142,7 @@
 </ul>
 <p><strong>（二）新闻内容来源（非直接接收您个人信息的处理者）：</strong></p>
 <p>The Conversation、Global Voices 等 RSS 新闻来源仅提供新闻内容本身；新闻缩略图由这些发布者自己的服务器直接提供给您的设备（见上文"新闻缩略图"相关说明）。这些内容提供方仅接收为获取相关内容所必需的请求参数，不会收到您的姓名、电子邮箱地址或其他直接身份识别信息。</p>
-<p>我们不会出售您的个人信息。仅在以下目的范围内与上述第三方服务提供方共享必要信息：数据分析与使用统计、广告与商业化、崩溃报告与故障诊断、服务改进，以及根据您的设置提供天气、空气质量、汇率和新闻内容。</p>
+<p>我们不会出售您的个人信息。仅在以下目的范围内与上述第三方服务提供方共享必要信息：数据分析与使用统计、广告与商业化、崩溃报告与故障诊断、服务改进、检查本应用的新版本，以及根据您的设置提供天气、空气质量、汇率和新闻内容。</p>
 <br>
 <h3><strong>个人信息的跨境传输</strong></h3>
 <p>由于本应用使用的部分第三方服务（如上文"第三方 SDK 与信息共享"所列）的服务器位于中国大陆以外地区，您的部分个人信息（主要为设备标识符、应用使用数据、崩溃诊断信息，以及您为获取天气、汇率、新闻内容而主动提供的城市名称、货币代码和语言选择，均不包含姓名、电子邮箱等直接身份识别信息）可能会被传输至中国大陆以外的国家或地区进行处理。</p>
@@ -180,13 +181,13 @@
 <p>如您认为我们对您个人信息的处理不符合法律规定或本政策的约定，您可以通过本政策"联系我们"部分列明的方式与我们联系；您也有权向国家网信部门或其他有权部门进行投诉或举报。</p>
 <br>
 <h3><strong>您的同意</strong></h3>
-<p>当我们的处理活动以您的同意为基础时，您通过主动选择启用相关功能或操作来给予该同意。您可以随时撤回同意，撤回不影响撤回前基于同意已进行处理的效力。基于其他合法性基础的处理活动按上文所述方式进行。</p>
+<p>当我们的处理活动以您的同意为基础时，您通过主动选择启用相关功能或操作来给予该同意。您可以随时撤回同意，撤回不影响撤回前基于同意已进行处理的效力。您可以直接在本应用的“设置 &gt; 撤回同意”中撤回同意，也可以通过本政策所列方式联系我们撤回。基于其他合法性基础的处理活动按上文所述方式进行。</p>
 <br>
 <h3><strong>联系我们</strong></h3>
 <p>如您对使用本应用过程中的隐私问题有任何疑问，或对我们的处理方式有任何疑问，请通过电子邮箱与我们联系：<a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a>。</p>
 <br>
 <h3><strong>生效日期</strong></h3>
-<p>本隐私政策自 2026-10-5 起生效。</p>
+<p>本隐私政策自 2026-12-1 起生效。</p>
 </div>
 
 <div id="content-en-pipl">
@@ -261,6 +262,7 @@
 <ul>
   <li><strong>HUAWEI AGConnect Core / HiAnalytics</strong> — Operator: Huawei Software Technologies Co., Ltd.; Data collected: device identifiers, application usage statistics, application events; Purpose: usage analytics, service operation; Privacy policy: <a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
   <li><strong>HUAWEI Ads Kit</strong> — Operator: Huawei Software Technologies Co., Ltd. and partner advertisers; Data collected: device identifiers (such as OAID, and other identifiers used on applicable devices and services), ad interaction data; Purpose: ad serving; Privacy policy: <a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
+  <li><strong>HUAWEI AppGallery app update service</strong> — Operator: Huawei Software Technologies Co., Ltd.; Data collected: application package name and version, device information (such as device model and system version); Purpose: checking whether a newer version of the Application is available in AppGallery; Privacy policy: <a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707</a></li>
   <li><strong>Google Cloud Platform (our own backend infrastructure, including Firestore and Cloud Functions)</strong> — Operator: Google LLC; Data collected: city name, currency code, and language selection needed for the request, and the hashed IP address; Purpose: providing weather, air quality, currency, and news briefing features; Privacy policy: <a href="https://cloud.google.com/terms/cloud-privacy-notice">https://cloud.google.com/terms/cloud-privacy-notice</a></li>
   <li><strong>OpenWeatherMap</strong> — Operator: OpenWeather Ltd; Data collected: the city name forwarded via our backend (for location lookup) and the resulting latitude/longitude coordinates; Purpose: providing weather and air quality data; Privacy policy: <a href="https://openweathermap.org/privacy-policy">https://openweathermap.org/privacy-policy</a></li>
   <li><strong>WeatherAPI.com</strong> — Operator: WeatherAPI.com; Data collected: the city name forwarded via our backend; Purpose: a backup weather data source when OpenWeatherMap is temporarily unavailable; Privacy policy: <a href="https://www.weatherapi.com/privacy.aspx">https://www.weatherapi.com/privacy.aspx</a></li>
@@ -269,7 +271,7 @@
 </ul>
 <p><strong>(2) News content sources (not direct recipients of your personal information):</strong></p>
 <p>RSS news sources such as The Conversation and Global Voices provide only the news content itself; news thumbnail images are provided directly to your device by these publishers' own servers (see "News Thumbnail Images" above). These content providers receive only the request parameters necessary to retrieve the relevant content, and do not receive your name, email address, or other direct identity information.</p>
-<p>We do not sell your personal information. We share necessary information with the third-party service providers above only for the following purposes: data analytics and usage statistics, advertising and monetization, crash reporting and troubleshooting, service improvement, and providing weather, air quality, currency, and news content according to your settings.</p>
+<p>We do not sell your personal information. We share necessary information with the third-party service providers above only for the following purposes: data analytics and usage statistics, advertising and monetization, crash reporting and troubleshooting, service improvement, checking for new versions of the Application, and providing weather, air quality, currency, and news content according to your settings.</p>
 <br>
 <h3><strong>Cross-Border Transfer of Personal Information</strong></h3>
 <p>Because the servers of some third-party services used by the Application (as listed in "Third-Party SDKs and Information Sharing" above) are located outside mainland China, some of your personal information (primarily device identifiers, application usage data, crash diagnostic information, and the city name, currency code, and language selection you actively provide to obtain weather, currency, and news content — none of which includes name, email address, or other directly identifying information) may be transferred to, and processed in, countries or regions outside mainland China.</p>
@@ -308,200 +310,20 @@
 <p>If you believe that our processing of your personal information does not comply with the law or with this Policy, you may contact us through the means listed in the "Contact Us" section of this Policy; you also have the right to file a complaint or report with the national cyberspace administration or other competent authority.</p>
 <br>
 <h3><strong>Your Consent</strong></h3>
-<p>Where our processing activities are based on your consent, you give that consent by actively choosing to enable the relevant feature or by taking the relevant action. You may withdraw your consent at any time; withdrawal does not affect the validity of processing already carried out based on consent before the withdrawal. Processing activities based on other legal bases are carried out as described above.</p>
+<p>Where our processing activities are based on your consent, you give that consent by actively choosing to enable the relevant feature or by taking the relevant action. You may withdraw your consent at any time; withdrawal does not affect the validity of processing already carried out based on consent before the withdrawal. You can withdraw your consent directly within the Application, under Settings &gt; Withdraw consent, or by contacting us as described in this Policy. Processing activities based on other legal bases are carried out as described above.</p>
 <br>
 <h3><strong>Contact Us</strong></h3>
 <p>If you have any questions about privacy in connection with your use of the Application, or about how we process your information, please contact us by email: <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a>.</p>
 <br>
 <h3><strong>Effective Date</strong></h3>
-<p>This Privacy Policy is effective as of 2026-10-5.</p>
-</div>
-
-<div id="content-en-general">
-<h2><strong>Privacy Policy</strong></h2>
-<p>This privacy policy applies to the Wonder Alarm app for mobile devices, together with any related services operated by AlphaMu Studios (collectively, the "Application"). AlphaMu Studios is hereby referred to as the "Service Provider".</p>
-<br>
-<h3><strong>Information Collection and Use</strong></h3>
-<p>The Application does not directly collect personal data. However, information may be collected automatically through third-party services when you download and use the Application.</p>
-<p>Your alarms, custom labels, custom alarm sounds, sleep logs, and water and stretch tracking data are stored only locally on your device and are never transmitted to the Service Provider or to any third party.</p>
-<ul>
-  <li>Your device's Internet Protocol address</li>
-  <li>Device identifiers (such as the Advertising Identifier, and other device identifiers used on applicable devices and services, such as OAID)</li>
-  <li>The pages of the Application that you visit, the time and date of your visit, the time spent on those pages</li>
-  <li>The time spent on the Application</li>
-  <li>Application crash logs, non-fatal error messages and performance analytics</li>
-  <li>Your mobile operating system you use</li>
-</ul>
-<p>The Application does not directly collect personally identifiable information such as your name, email address, or phone number. However, it processes device-related identifiers and usage data through third-party services for analytics and advertising purposes.</p>
-<p>The Application also allows you to select a city, a base currency, and an in-app display language. To provide weather, currency, and news content, the city name, currency code, and your selected app language are sent to the Service Provider's own backend service. For news specifically, your device's region and system language — detected automatically from your device settings, not separately selected within the app — are also sent, so that region-appropriate headlines can be retrieved. In every case, only these necessary values are forwarded — never any personally identifiable information — to third-party weather, currency, and news data providers in order to retrieve and display this content. News thumbnail images, when available, are loaded directly from the original publisher's own servers, which is standard practice for news and RSS readers; this means your device connects directly to that publisher when displaying such an image.</p>
-<p>The Service Provider's own backend service also necessarily receives your device's IP address with every request, which it uses briefly and only in a cryptographically hashed (non-reversible) form to apply rate limiting and protect the service against abuse; this record is automatically deleted within a few minutes. The city name you enter is processed the same way: it is stored on the backend only as a cryptographically hashed (non-reversible) cache key, used solely to avoid repeating the same request to the third-party weather provider, and is never stored in a form that could be read back as the city you typed.</p>
-<br>
-<h3><strong>Device Permissions Required</strong></h3>
-<p>To function properly as a reliable alarm clock, the Application requires the following system permissions. The Service Provider only uses these permissions to provide the core functionality of the app, and no personal data from them is ever collected, stored, or transmitted:</p>
-<ul>
-  <li>Exact Alarm (SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM): Required to trigger your alarms precisely at the exact second you have set them.</li>
-  <li>Notification Permission: Required to display the active alarm status in your status bar and to trigger alerts.</li>
-  <li>Battery Optimization Settings: The app opens the system's battery optimization list so you can manually exclude it, preventing the Android OS from putting the app to sleep and ensuring that your alarms will ring reliably even if the device is in deep sleep.</li>
-  <li>System Alert Window / Draw Over Other Apps: Required to display the full-screen alarm dismiss interface over your lock screen or other running Applications when an alarm goes off, and to display the bedtime reminder popup at your configured bedtime.</li>
-  <li>Full-Screen Intent (USE_FULL_SCREEN_INTENT): Required to launch the alarm-ringing screen directly over your lock screen when an alarm fires, so you see it immediately instead of only a notification.</li>
-  <li>Foreground Service (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK): Required to keep the alarm sound playing reliably in the background while the alarm is ringing.</li>
-  <li>Receive Boot Completed (RECEIVE_BOOT_COMPLETED): Required to automatically re-schedule your alarms after your device restarts, so they continue to work without you needing to reopen the app.</li>
-</ul>
-<br>
-<h3><strong>Cookies and tracking technologies</strong></h3>
-<p>The Application or its third-party SDKs may use cookies, SDKs, pixels, device identifiers, and similar technologies to support functionality, analytics, service delivery, and advertising. Where required by applicable law (such as in the European Economic Area), the Service Provider will obtain consent before using non-essential tracking technologies.</p>
-<br>
-<h3><strong>Your Rights</strong></h3>
-<p>Depending on your location, you may have the right to:</p>
-<p>* Access your personal data</p>
-<p>* Request correction or deletion</p>
-<p>* Object to or restrict processing</p>
-<p>* Withdraw consent at any time</p>
-<p>* Request data portability</p>
-<p>To exercise your rights, contact: <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a></p>
-<br>
-<h3><strong>Your California privacy rights (CCPA/CPRA)</strong></h3>
-<p>If you are a California resident, you have the right to know what personal information is collected, the right to delete personal information, the right to opt out of the sale or sharing of personal information, and the right to non-discrimination for exercising these rights. To exercise your CCPA/CPRA rights, contact the Service Provider at <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a>.</p>
-<p>The Service Provider does not sell personal information as defined under CCPA/CPRA.</p>
-<p>The Service Provider does not send you marketing communications. If you contact the Service Provider directly (for example, by email), your message and any information you provide will be used only to respond to your inquiry.</p>
-<br>
-<h3><strong>Third Party Access</strong></h3>
-<p>The Application uses third-party services that may collect, process, and store information in accordance with their own privacy policies. These services include:</p>
-<ul>
-  <li>
-    <p>HUAWEI AGConnect Core / HiAnalytics</p>
-  </li>
-  <li>
-    <p>HUAWEI Ads Kit</p>
-  </li>
-  <li>
-    <p>OpenWeatherMap</p>
-  </li>
-  <li>
-    <p>WeatherAPI.com (fallback weather source, used only when OpenWeatherMap is temporarily unavailable)</p>
-  </li>
-  <li>
-    <p>NewsData.io</p>
-  </li>
-  <li>
-    <p>Frankfurter API</p>
-  </li>
-  <li>
-    <p>Google Cloud Platform (the Service Provider's own backend infrastructure, including Firestore and Cloud Functions)</p>
-  </li>
-  <li>
-    <p>The Conversation (RSS news source)</p>
-  </li>
-  <li>
-    <p>Global Voices (RSS news source)</p>
-  </li>
-</ul>
-<p>These third parties may collect data such as device identifiers, usage data, and diagnostic information.</p>
-<p>Advertising providers such as HUAWEI Ads Kit may use advertising identifiers and similar technologies to display personalized or non-personalized ads, depending on your location and consent choices (where required by law, such as in the EEA/UK).</p>
-<br>
-<h3><strong>Data Sharing</strong></h3>
-<p>The Service Provider does not sell your personal data. Information may be shared with third-party Service Providers strictly for the following purposes:</p>
-<ul>
-  <li>Analytics and usage measurement</li>
-  <li>Advertising and monetization</li>
-  <li>Crash reporting and diagnostics</li>
-  <li>Service improvement</li>
-  <li>Providing weather, air quality, currency, and news content relevant to your settings</li>
-</ul>
-<br>
-<h3><strong>International Data Transfers</strong></h3>
-<p>The Service Provider or its third-party Service Providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, the Service Provider will use appropriate mechanisms.</p>
-<ul>
-  <li>Standard Contractual Clauses (SCCs) approved by the European Commission</li>
-  <li>Adequacy decisions or other legally recognized transfer mechanisms</li>
-  <li>Your consent, where required and legally permitted</li>
-</ul>
-<p>Data protection laws in other countries may differ from those in your jurisdiction. Where required by law, the Service Provider will apply appropriate safeguards and obtain any consent required for the transfer.</p>
-<p>Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. For more information about how these third-party services handle data, please refer to their respective privacy policies below:</p>
-<ul>
-  <li>
-    <p><a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">HUAWEI AGConnect Core / HiAnalytics</a></p>
-  </li>
-  <li>
-    <p><a href="https://developer.huawei.com/consumer/en/doc/development/hmscore-common-Guides/privacy-0000001261262707">HUAWEI Ads Kit</a></p>
-  </li>
-  <li>
-    <p><a href="https://openweathermap.org/privacy-policy">OpenWeatherMap</a></p>
-  </li>
-  <li>
-    <p><a href="https://www.weatherapi.com/privacy.aspx">WeatherAPI.com</a></p>
-  </li>
-  <li>
-    <p><a href="https://newsdata.io/privacy-policy">NewsData.io</a></p>
-  </li>
-  <li>
-    <p>Frankfurter (an open, non-commercial exchange rate API operated using European Central Bank reference data; it does not collect or process personal data and does not publish a separate consumer privacy policy)</p>
-  </li>
-  <li>
-    <p><a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Platform</a></p>
-  </li>
-  <li>
-    <p><a href="https://theconversation.com/us/privacy-policy">The Conversation</a></p>
-  </li>
-  <li>
-    <p><a href="https://globalvoices.org/privacy/">Global Voices</a></p>
-  </li>
-</ul>
-<br>
-<h3><strong>Data Disclosure</strong></h3>
-<p>The Service Provider may disclose User Provided and Automatically Collected Information:</p>
-<ul>
-  <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
-  <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request;</li>
-  <li>with their trusted services providers who work on their behalf, do not have an independent use of the information the Service Provider discloses to them, and have agreed to adhere to the rules set forth in this privacy statement.</li>
-</ul>
-<br>
-<h3><strong>Opt-Out Rights</strong></h3>
-<p>You can stop further collection of information from your mobile device by uninstalling the Application. Uninstalling will stop the Application from collecting data from your device, but it does not automatically delete information that has already been transmitted to the Service Provider or to third parties.</p>
-<br>
-<h3><strong>Data Retention Policy</strong></h3>
-<p>The Service Provider retains personal data based on its necessity for the stated purposes:</p>
-<ul>
-  <li>Automatically Collected Data: Retention periods may vary depending on the third-party Service Providers used by the Application</li>
-  <li>Diagnostic and crash data: retained as needed to improve Application stability</li>
-  <li>Aggregated or de-identified data: May be retained for longer periods</li>
-  <li>Data required for legal compliance: Retained as long as required by applicable law</li>
-</ul>
-<p>If any user-provided data is ever collected, it will be retained only for as long as necessary for its intended purpose, unless a longer retention period is required by law.</p>
-<br>
-<h3><strong>Children's Privacy</strong></h3>
-<p>The Application is not directed to children under the age of 13. In jurisdictions where a higher minimum age is required (such as the European Economic Area), the Application is not intended for users below that age unless appropriate consent has been obtained.</p>
-<p>The Service Provider does not knowingly solicit data from children or market the Application to them.</p>
-<p>Where parental or guardian consent is required under applicable law, the Application is not intended for use without that consent.</p>
-<p>While the Application does not directly request personal information (such as name, email address, or phone number), certain data (such as device identifiers and usage data) may be collected automatically by third-party services (e.g., analytics and advertising tools).</p>
-<p>In the event the Service Provider discovers that a child has provided personal information, the Service Provider will immediately delete this.</p>
-<p>If you are a parent or guardian and you are aware that your child has provided the Service Provider with personal information, please contact the Service Provider at <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a> so that they will be able to take the necessary actions.</p>
-<br>
-<h3><strong>Security</strong></h3>
-<p>The Service Provider implements reasonable technical and organizational measures to protect your information.</p>
-<br>
-<h3><strong>Data Breach Notification</strong></h3>
-<p>If a data breach occurs that affects your personal data, the Service Provider will notify you in accordance with applicable legal requirements, including, where required, providing information about the nature of the breach and the steps being taken to address it.</p>
-<br>
-<h3><strong>Changes</strong></h3>
-<p>The Service Provider may update this Privacy Policy from time to time. The Service Provider will notify you of material changes by posting the updated Privacy Policy with an effective date. Where required by law, the Service Provider will seek your consent to material changes before they take effect.</p>
-<p>Previous versions of this Privacy Policy will be maintained and made available upon request by contacting the Service Provider at <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a>.</p>
-<br>
-<h3><strong>Your Consent</strong></h3>
-<p>Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.</p>
-<br>
-<h3><strong>Contact Us</strong></h3>
-<p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at <a href="mailto:wonderalarm.support@gmail.com">wonderalarm.support@gmail.com</a>.</p>
-<br>
-<h3><strong>Effective date</strong></h3>
-<p>This privacy policy is effective as of 2026-10-5</p>
+<p>This Privacy Policy is effective as of 2026-12-1.</p>
 </div>
 
 <script>
   // Always PIPL mode - toggle between the Chinese and English translation of the SAME document.
   // No IP-based geo-detection any more (removed 2026-11-09): a Huawei AppGallery reviewer's own
   // test device/network apparently resolved to a non-China country via the ipapi.co lookup this
-  // used to make, which silently switched them to the general-English block below and caused a
+  // used to make, which silently switched them to a general-English block (since removed) and caused a
   // real review rejection for "no Chinese version available" / missing developer name (that block
   // never had the full developer name). This URL was submitted specifically to Huawei as the
   // China-compliance privacy policy URL, so it now always shows the Chinese PIPL text by default,
@@ -510,7 +332,6 @@
   function setPiplLang(lang) {
     document.getElementById('content-zh').style.display = (lang === 'zh') ? 'block' : 'none';
     document.getElementById('content-en-pipl').style.display = (lang === 'en') ? 'block' : 'none';
-    document.getElementById('content-en-general').style.display = 'none';
     document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.querySelector('.lang-switch').style.display = 'flex';
@@ -522,4 +343,3 @@
 
 </body>
 </html>
-
